@@ -5,6 +5,9 @@ function printEven4to22() {
     //code here
     //code here
     //code here
+    for (let i = 4; i <= 22; i += 2) {
+        console.log(i);
+    }
 }
 
 // Test Cases (1/1)

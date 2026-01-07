@@ -56,7 +56,7 @@ const numberMap = {
         func: Demo1.print1to20,
         expected: Array.from({ length: 20 }, (_, i) => i + 1).join(' '),
     },
-    '000': {
+    20: {
         name: 'Demo2: printOdd3to20',
         type: 'log',
         func: Demo2.printOdd3to20,
@@ -245,3 +245,4 @@ function runAll() {
 // ================= USAGE =================
 runAll();
 // runByNumber("00"); // example
+// runByNumber(20);
